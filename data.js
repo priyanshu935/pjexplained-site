@@ -32,7 +32,7 @@ const PJ = {
 
   instagram: {
     name: "thePJ", handle: "@pjexplained", url: "https://www.instagram.com/pjexplained",
-    followers: "951K", posts: "2,208", rhythm: "Daily",
+    followers: "953K", posts: "2,208", rhythm: "Daily",
     avgViews: "",     // e.g. "450K" — fill in from Instagram Insights, shows up automatically
     engagement: "",   // e.g. "6.2%"
     avatar: "/assets/ig-avatar.jpg" // saved locally; Instagram image links expire
@@ -55,7 +55,7 @@ const PJ = {
   // Your reach. Shown right under the hero.
   totals: [
     { value: "2.71M",  label: "YouTube subscribers" },
-    { value: "951K",   label: "Instagram followers" },
+    { value: "953K",   label: "Instagram followers" },
     { value: "5.3M+",  label: "followers across platforms" },
     { value: "2.5B+",  label: "YouTube views" }
   ],
@@ -93,7 +93,7 @@ const PJ = {
   // Socials, shown with their real logos and colours. count = shown when filled in.
   // logo = the brand's icon name, bg = its brand colour
   socials: [
-    { name: "Instagram", handle: "@pjexplained", role: "Reels, posts and stories",         logo: "instagram", bg: "linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5)", count: "951K",   unit: "followers", url: "https://www.instagram.com/pjexplained" },
+    { name: "Instagram", handle: "@pjexplained", role: "Reels, posts and stories",         logo: "instagram", bg: "linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5)", count: "953K",   unit: "followers", url: "https://www.instagram.com/pjexplained" },
     { name: "Facebook",  handle: "PJ Explained", role: "Videos and updates",         logo: "facebook",  bg: "#0866ff", count: "194K",   unit: "followers", url: "https://www.facebook.com/pjexplained" },
     { name: "Threads",   handle: "@pjexplained", role: "Quick takes and updates",         logo: "threads",   bg: "#000",    count: "128.3K", unit: "followers", url: "https://www.threads.net/@pjexplained" },
     { name: "X",         handle: "@pjexplained", role: "Posts and film chatter",         logo: "x",         bg: "#000",    count: "61.8K",  unit: "followers", url: "https://x.com/pjexplained" },
@@ -247,7 +247,7 @@ const ICON = {
   apple:     '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.6 1.2-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-4.1zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 2.9 1.1.1 2.2-.6 2.9-1.4z"/></svg>',
   android:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 17a8.5 8.5 0 0 1 17 0z"/><path d="M6.5 6.5l2 3M17.5 6.5l-2 3"/><circle cx="8.8" cy="13.6" r=".9" fill="currentColor" stroke="none"/><circle cx="15.2" cy="13.6" r=".9" fill="currentColor" stroke="none"/></svg>',
   reel:      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><path d="M2.5 8h19M8 2.5l3 5.5M14 2.5l3 5.5"/><path d="M10 11.5v5.5l4.5-2.75z" fill="currentColor" stroke="none"/></svg>',
-  check:     '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.6 2.2 3.4-.4.9 3.3 3 1.7-1.2 3.2 1.2 3.2-3 1.7-.9 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-.9-3.3-3-1.7L3.3 13 2.1 9.8l3-1.7.9-3.3 3.4.4z"/><path d="M8 12.2l2.7 2.6L16.2 9" fill="none" stroke="#0a0a0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  check:     '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.6 2.2 3.4-.4.9 3.3 3 1.7-1.2 3.2 1.2 3.2-3 1.7-.9 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-.9-3.3-3-1.7L3.3 13 2.1 9.8l3-1.7.9-3.3 3.4.4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7.8 12.2l2.8 2.7 5.6-5.8" fill="none" style="stroke:var(--tick-ink,#0a0a0a)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   arrow:     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>',
   play:      '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>',
   eye:       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',

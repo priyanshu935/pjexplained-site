@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PJ Explained</title>
-<meta name="description" content="PJ Explained — Pop-Culture Enthusiast and building Moctale.in. 2.71M on YouTube, 951K on Instagram, 5.3M+ followers across platforms.">
+<meta name="description" content="PJ Explained — Pop-Culture Enthusiast and building Moctale.in. 2.71M on YouTube, 953K on Instagram, 5.3M+ followers across platforms.">
 <meta name="theme-color" content="#0a0a0a">
 <meta property="og:title" content="PJ Explained">
 <meta property="og:description" content="Pop-Culture Enthusiast & Building Moctale.in!">
@@ -1035,7 +1035,7 @@ duo(duoTotals[1], PJ.reels[0].img);
 const igRows = [["Posts", IG.posts], ["New reels", IG.rhythm], ["Avg. reel views", IG.avgViews], ["Engagement", IG.engagement]].filter(r => r[1]);
 $("[data-igcard]").innerHTML = `
   <div class="igbrand"><span class="blogo ig-grad">${logoMask("instagram")}</span><b>Instagram</b></div>
-  <div class="who"><span class="ring ig-grad">${img(IG.avatar, IG.name)}</span><div><b>${esc(IG.handle)} <span class="tick" style="color:#0a0a0a">${ICON.check}</span></b><span>${esc(IG.name)}</span></div></div>
+  <div class="who"><span class="ring ig-grad">${img(IG.avatar, IG.name)}</span><div><b>${esc(IG.handle)} <span class="tick" style="color:#0a0a0a;--tick-ink:#FFC600;font-size:.95em">${ICON.check}</span></b><span>${esc(IG.name)}</span></div></div>
   <div><span class="num big">${esc(IG.followers)}</span><span>followers</span></div>
   <p class="lead">Trailer drops, hot takes and reactions, posted the same day it happens.</p>
   <div class="rows">${igRows.map(r => `<div><span>${r[0]}</span><b>${esc(r[1])}</b></div>`).join("")}</div>
