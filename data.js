@@ -10,7 +10,7 @@
   ================================================================
 */
 const PJ = {
-  updated: "2026-11-29",
+  updated: "2026-12-09",
   name: "PJ Explained",
   realName: "Priyanshu Jaiswal",
   tagline: "Just a man with his internet connection.",
@@ -27,12 +27,12 @@ const PJ = {
 
   youtube: {
     name: "PJ Explained", handle: "@PJExplained", url: "https://www.youtube.com/@PJExplained",
-    subs: "2.71M", views: "2B+", videos: "3,342", since: "2017"
+    subs: "2.71M", views: "2B+", videos: "3,364", since: "2017"
   },
 
   instagram: {
     name: "thePJ", handle: "@pjexplained", url: "https://www.instagram.com/pjexplained",
-    followers: "953K", posts: "2,208", rhythm: "Daily",
+    followers: "957K", posts: "2,236", rhythm: "Daily",
     avgViews: "",     // e.g. "450K" — fill in from Instagram Insights, shows up automatically
     engagement: "",   // e.g. "6.2%"
     avatar: "/assets/ig-avatar.jpg" // saved locally; Instagram image links expire
@@ -40,35 +40,34 @@ const PJ = {
 
   // Latest Instagram reels (newest first). date = day it was posted.
   reels: [
-    { url: "https://www.instagram.com/pjexplained/reel/DgUuTuBJLyW/", date: "2026-11-29", img: "/assets/reels/DgUuTuBJLyW.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/DgUFWgFhPIi/", date: "2026-11-29", img: "/assets/reels/DgUFWgFhPIi.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/DgSO5_cp9dF/", date: "2026-11-28", img: "/assets/reels/DgSO5_cp9dF.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/DgRgt8cpsT7/", date: "2026-11-28", img: "/assets/reels/DgRgt8cpsT7.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/DgPmKnKJU61/", date: "2026-11-27", img: "/assets/reels/DgPmKnKJU61.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/DgO7qunhk7Y/", date: "2026-11-27", img: "/assets/reels/DgO7qunhk7Y.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/DgM-J6_JYnz/", date: "2026-11-26", img: "/assets/reels/DgM-J6_JYnz.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/DgMW8FlhKai/", date: "2026-11-26", img: "/assets/reels/DgMW8FlhKai.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/DgKarteJmlR/", date: "2026-11-25", img: "/assets/reels/DgKarteJmlR.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/DgH1okZPPMp/", date: "2026-11-24", img: "/assets/reels/DgH1okZPPMp.jpg" }
+    { url: "https://www.instagram.com/pjexplained/reel/Dgu6jBDhS9V/", date: "2026-12-09", img: "/assets/reels/Dgu6jBDhS9V.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DgusvFxB8II/", date: "2026-12-09", img: "/assets/reels/DgusvFxB8II.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DguedUMhxTi/", date: "2026-12-09", img: "/assets/reels/DguedUMhxTi.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DguVDjQyEnn/", date: "2026-12-09", img: "/assets/reels/DguVDjQyEnn.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/Dgt1PH9BQXf/", date: "2026-12-09", img: "/assets/reels/Dgt1PH9BQXf.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DgtpiE5N8O0/", date: "2026-12-09", img: "/assets/reels/DgtpiE5N8O0.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DgrysXBytXC/", date: "2026-12-08", img: "/assets/reels/DgrysXBytXC.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DgrJmbGhaqV/", date: "2026-12-08", img: "/assets/reels/DgrJmbGhaqV.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/Dgpvm7Cgv0a/", date: "2026-12-07", img: "/assets/reels/Dgpvm7Cgv0a.jpg" }
   ],
 
   // Your reach. Shown right under the hero.
   totals: [
     { value: "2.71M",  label: "YouTube subscribers" },
-    { value: "953K",   label: "Instagram followers" },
+    { value: "957K",   label: "Instagram followers" },
     { value: "5.3M+",  label: "followers across platforms" },
-    { value: "2.5B+",  label: "YouTube views" }
+    { value: "2.6B+",  label: "YouTube views" }
   ],
 
   // Every YouTube channel in the PJ Explained network. featured = big photo card on the home page.
   channels: [
-    { name: "PJ Explained",              handle: "@PJExplained",            subs: "2.71M", videos: "3.3K", url: "https://www.youtube.com/@PJExplained",            featured: true, tag: "Main channel", group: "pj", icon: "youtube", cover: "G-GOouv3dDI", coverPos: "50% 35%",
+    { name: "PJ Explained",              handle: "@PJExplained",            subs: "2.71M", videos: "3.4K", url: "https://www.youtube.com/@PJExplained",            featured: true, tag: "Main channel", group: "pj", icon: "youtube", cover: "G-GOouv3dDI", coverPos: "50% 35%",
       avatar: "https://yt3.googleusercontent.com/ytc/AIdro_kZDPy1Lt5dc0Doto1Dqb-uG24R6B1ZkeH7E58r4NMUxkE=s160-c-k-c0x00ffffff-no-rj" },
-    { name: "thePJ",                     handle: "@thepjoffical",           subs: "455K",  videos: "775",  url: "https://www.youtube.com/@thepjoffical",           featured: true, tag: "Reactions", group: "pj", icon: "youtube", cover: "pR3jJlXSMm0", coverPos: "62% 40%",
+    { name: "thePJ",                     handle: "@thepjoffical",           subs: "456K",  videos: "841",  url: "https://www.youtube.com/@thepjoffical",           featured: true, tag: "Reactions", group: "pj", icon: "youtube", cover: "pR3jJlXSMm0", coverPos: "62% 40%",
       avatar: "https://yt3.googleusercontent.com/ARz1iH-SuC2pPQffFIDkkA9B-VU6PIFTffNZg3UhNf9Ys5eDMv65fFxIHfMpX4Q5WlVWYX2fFg=s160-c-k-c0x00ffffff-no-rj" },
-    { name: "Men of Culture",            handle: "@menofculturepodcast",    subs: "419K",  videos: "634",  url: "https://www.youtube.com/@menofculturepodcast",    featured: true, tag: "Podcast", group: "moc", icon: "podcast", cover: "VrAqu5_tq2s", coverPos: "30% 40%", verified: true,
+    { name: "Men of Culture",            handle: "@menofculturepodcast",    subs: "420K",  videos: "638",  url: "https://www.youtube.com/@menofculturepodcast",    featured: true, tag: "Podcast", group: "moc", icon: "podcast", cover: "VrAqu5_tq2s", coverPos: "30% 40%", verified: true,
       avatar: "https://yt3.googleusercontent.com/yhWP66MIak2Jigz8WRrdzJj1UJA7df6WrkIdey5BbNk8O-D2G9pQTbIfK03erOlypgKsn5sH=s160-c-k-c0x00ffffff-no-rj" },
-    { name: "Men of Culture Highlights", handle: "@menofculturehighlights", subs: "222K",  videos: "2.8K", url: "https://www.youtube.com/@menofculturehighlights", tag: "Podcast highlights", group: "moc", ext: true, icon: "podcast",
+    { name: "Men of Culture Highlights", handle: "@menofculturehighlights", subs: "223K",  videos: "2.9K", url: "https://www.youtube.com/@menofculturehighlights", tag: "Podcast highlights", group: "moc", ext: true, icon: "podcast",
       avatar: "https://yt3.googleusercontent.com/ZTzKSl5khHFLDTAWkFP7PZZikio9a90V6XqQEOP8dO6eGiZhdU3m0bAeJrg1LYAMKCTQ5CzuFg=s160-c-k-c0x00ffffff-no-rj" },
     { name: "Men of Culture Ultra",      handle: "@MenofCultureUltra",      subs: "166K",  videos: "278",  url: "https://www.youtube.com/@MenofCultureUltra", tag: "Podcast extension", group: "moc", ext: true, icon: "podcast",
       avatar: "https://yt3.googleusercontent.com/1rOrRYgogQ5e4VKojTNG7zU4-V3SxhSJFr-s-WOHpa8vBESdLjyzY0kUFMSrXExHGkq4_3jH=s160-c-k-c0x00ffffff-no-rj" },
@@ -85,17 +84,17 @@ const PJ = {
   ],
   networkTotals: [
     { value: "4M+",    label: "YouTube subscribers" },
-    { value: "2.5B+",  label: "YouTube views" },
-    { value: "7,800+", label: "videos published" },
+    { value: "2.6B+",  label: "YouTube views" },
+    { value: "7,900+", label: "videos published" },
     { value: "7",      label: "YouTube channels" }
   ],
 
   // Socials, shown with their real logos and colours. count = shown when filled in.
   // logo = the brand's icon name, bg = its brand colour
   socials: [
-    { name: "Instagram", handle: "@pjexplained", role: "Reels, posts and stories",         logo: "instagram", bg: "linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5)", count: "953K",   unit: "followers", url: "https://www.instagram.com/pjexplained" },
-    { name: "Facebook",  handle: "PJ Explained", role: "Videos and updates",         logo: "facebook",  bg: "#0866ff", count: "194K",   unit: "followers", url: "https://www.facebook.com/pjexplained" },
-    { name: "Threads",   handle: "@pjexplained", role: "Quick takes and updates",         logo: "threads",   bg: "#000",    count: "128.3K", unit: "followers", url: "https://www.threads.net/@pjexplained" },
+    { name: "Instagram", handle: "@pjexplained", role: "Reels, posts and stories",         logo: "instagram", bg: "linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5)", count: "957K",   unit: "followers", url: "https://www.instagram.com/pjexplained" },
+    { name: "Facebook",  handle: "PJ Explained", role: "Videos and updates",         logo: "facebook",  bg: "#0866ff", count: "197K",   unit: "followers", url: "https://www.facebook.com/pjexplained" },
+    { name: "Threads",   handle: "@pjexplained", role: "Quick takes and updates",         logo: "threads",   bg: "#000",    count: "128.1K", unit: "followers", url: "https://www.threads.net/@pjexplained" },
     { name: "X",         handle: "@pjexplained", role: "Posts and film chatter",         logo: "x",         bg: "#000",    count: "61.8K",  unit: "followers", url: "https://x.com/pjexplained" },
     { name: "Snapchat",  handle: "@pjexplained", role: "Stories and behind the scenes",         logo: "snapchat",  bg: "#fffc00", fg: "#000", url: "https://www.snapchat.com/add/pjexplained" },
     { name: "WhatsApp",  handle: "PJ Explained channel", role: "Channel for new video alerts", logo: "whatsapp",  bg: "#25d366", url: "https://whatsapp.com/channel/0029VaijEmHFXUuRpevXex2o" },
@@ -120,10 +119,10 @@ const PJ = {
     stats: [
       // key "appstore" is refreshed automatically; the others you update by hand
       { key: "downloads", value: "100K+", label: "downloads on Google Play" },
-      { key: "play",      value: "4.8★",  label: "Google Play · 8.37K reviews" },
-      { key: "appstore",  value: "4.7★",  label: "App Store · 383 ratings" },
+      { key: "play",      value: "4.8★",  label: "Google Play · 8.54K reviews" },
+      { key: "appstore",  value: "4.7★",  label: "App Store · 389 ratings" },
       { key: "rank",      value: "#181",  label: "App Store India · Entertainment" },
-      { key: "ig",        value: "45K",   label: "on Instagram @moctale.in" }
+      { key: "ig",        value: "47K",   label: "on Instagram @moctale.in" }
     ],
     // App screenshots from the store listing
     screens: [
@@ -143,27 +142,27 @@ const PJ = {
 
   // Latest YouTube uploads. id = the part after "watch?v=". date = day it went live.
   latest: [
-    { id: "tkp4AElf-qs", channel: "PJ Explained",   date: "2026-11-28", views: "751K", title: "Bigg Boss Is NOT a Family Show" },
-    { id: "qw2-VB_cfpo", channel: "PJ Explained",   date: "2026-11-25", views: "763K", title: "Steve Rogers Is the Real Villain of Doomsday" },
-    { id: "ZofzcwNE7-c", channel: "thePJ",          date: "2026-11-23", views: "1.4M", title: "Avengers Doomsday Final Trailer • Reaction" },
-    { id: "A46yjvbtrVU", channel: "PJ Explained",   date: "2026-11-23", views: "1M", title: "Doomsday Final Trailer Review: Avengers & X-Men Are Back!" },
-    { id: "sOBaRXSfuVs", channel: "Men of Culture", date: "2026-11-21", views: "458K", title: "We Tried GTA 6! Godzilla Minus Zero & Ramayana Box Office" },
-    { id: "gcu-c-EArm4", channel: "PJ Explained",   date: "2026-11-20", views: "795K", title: "Doomsday Trailer Nahi Aaya To, Dhindora Hi Dekh Lo" },
-    { id: "F0fmrpgsXVE", channel: "Men of Culture", date: "2026-11-15", views: "455K", title: "Marvel Rocks, DC Shocks and A.I. Salman Khan" },
-    { id: "J4vIGf4bqT4", channel: "PJ Explained",   date: "2026-11-15", views: "1.1M", title: "Badhai Ho, Nuksan Hua Hai: Ramayana Part 1" },
-    { id: "as_8PkL0E5g", channel: "thePJ",          date: "2026-11-13", views: "720K", title: "Dhindora 2 Trailer • Reaction" }
+    { id: "Dc6qHf96vB4", channel: "PJ Explained",   date: "2026-12-09", views: "534K", title: "Doomsday Ne King Ko Tod Diya?" },
+    { id: "B4m7Fw7sQJQ", channel: "thePJ",          date: "2026-12-08", views: "417K", title: "Godzilla x Kong Supernova Teaser Trailer • Reaction" },
+    { id: "SjSt-vXB3ho", channel: "thePJ",          date: "2026-12-07", views: "330K", title: "Spider-Man Beyond the Spider-Verse Trailer • Reactions" },
+    { id: "2JgJ_txOMag", channel: "Men of Culture", date: "2026-12-05", views: "591K", title: "Bhai, It's Done Bro" },
+    { id: "5hB_4awqV0Y", channel: "PJ Explained",   date: "2026-12-04", views: "1.1M", title: "Maatrubhumi Movie Review" },
+    { id: "CevjOY5bmdM", channel: "PJ Explained",   date: "2026-12-03", views: "1.3M", title: "Spider-Man Brand New Day: New Post-Credit Scene Leaked" },
+    { id: "IhHUrke45lA", channel: "thePJ",          date: "2026-12-01", views: "409K", title: "Voltron Teaser Trailer • Reaction" },
+    { id: "T6LpX2ErJMs", channel: "PJ Explained",   date: "2026-11-30", views: "930K", title: "Who Will Beat Doctor Doom?" },
+    { id: "ZC4O497vLVo", channel: "Men of Culture", date: "2026-11-30", views: "452K", title: "Marvel Going Crazy with TV Spots: Doomsday, Panchayat & King" }
   ],
 
   // Slider on /links: latest PJ Explained uploads
   pjVideos: [
-    { id: "tkp4AElf-qs", date: "2026-11-28", views: "751K", title: "Bigg Boss Is NOT a Family Show" },
-    { id: "qw2-VB_cfpo", date: "2026-11-25", views: "763K", title: "Steve Rogers Is the Real Villain of Doomsday" },
+    { id: "Dc6qHf96vB4", date: "2026-12-09", views: "534K", title: "Doomsday Ne King Ko Tod Diya?" },
+    { id: "5hB_4awqV0Y", date: "2026-12-04", views: "1.1M", title: "Maatrubhumi Movie Review" },
+    { id: "CevjOY5bmdM", date: "2026-12-03", views: "1.3M", title: "Spider-Man Brand New Day: New Post-Credit Scene Leaked" },
+    { id: "T6LpX2ErJMs", date: "2026-11-30", views: "930K", title: "Who Will Beat Doctor Doom?" },
+    { id: "tkp4AElf-qs", date: "2026-11-28", views: "1.4M", title: "Bigg Boss Is NOT a Family Show" },
+    { id: "qw2-VB_cfpo", date: "2026-11-25", views: "829K", title: "Steve Rogers Is the Real Villain of Doomsday" },
     { id: "A46yjvbtrVU", date: "2026-11-23", views: "1M", title: "Doomsday Final Trailer Review: Avengers & X-Men Are Back!" },
-    { id: "gcu-c-EArm4", date: "2026-11-20", views: "795K", title: "Doomsday Trailer Nahi Aaya To, Dhindora Hi Dekh Lo" },
-    { id: "J4vIGf4bqT4", date: "2026-11-15", views: "1.1M", title: "Badhai Ho, Nuksan Hua Hai: Ramayana Part 1" },
-    { id: "Sv1Dt8mdFlU", date: "2026-11-13", views: "724K", title: "Kya Ravan Ko Glorify Kiya Gaya?" },
-    { id: "6nGTspKcjKA", date: "2026-11-11", views: "708K", title: "Why Doom Needs Wanda in Avengers Doomsday" },
-    { id: "50nAp0xuY0E", date: "2026-11-05", views: "2.4M", title: "Ramayana Post-Credit Scene & Ending Explained" }
+    { id: "gcu-c-EArm4", date: "2026-11-20", views: "835K", title: "Dhindora Season 2 Review" }
   ],
 
   // thePJ — the raw, real side of PJ Explained
@@ -171,19 +170,19 @@ const PJ = {
     name: "thePJ", handle: "@thepjoffical", url: "https://www.youtube.com/@thepjoffical",
     blurb: "The raw, unfiltered side of PJ Explained — first reactions the moment a trailer drops, no script, no edits.",
     stats: [
-      { value: "455K",  label: "subscribers" },
-      { value: "181M+", label: "views" },
+      { value: "456K",  label: "subscribers" },
+      { value: "183M+", label: "views" },
       { value: "1.4M",  label: "top reaction this month" }
     ],
     videos: [
+      { id: "B4m7Fw7sQJQ", date: "2026-12-08", views: "417K", title: "Godzilla x Kong Supernova Teaser Trailer • Reaction" },
+      { id: "SjSt-vXB3ho", date: "2026-12-07", views: "330K", title: "Spider-Man Beyond the Spider-Verse Trailer • Reactions" },
+      { id: "IhHUrke45lA", date: "2026-12-01", views: "409K", title: "Voltron Teaser Trailer • Reaction" },
+      { id: "eeKvrp1jqzc", date: "2026-12-01", views: "114K", title: "This Is Literally Me" },
       { id: "ZofzcwNE7-c", date: "2026-11-23", views: "1.4M", title: "Avengers Doomsday Final Trailer • Reaction" },
-      { id: "as_8PkL0E5g", date: "2026-11-13", views: "720K", title: "Dhindora 2 Trailer • Reaction" },
-      { id: "vhjDhD9LoBc", date: "2026-11-12", views: "347K", title: "Salman Bhai, Why?" },
-      { id: "vnC29zYBetQ", date: "2026-11-11", views: "214K", title: "Doom Did It Again" },
-      { id: "720Af0_Dx5U", date: "2026-11-10", views: "119K", title: "They Can't Keep Getting Away With It" },
-      { id: "UtvAD7AoFS8", date: "2026-10-28", views: "298K", title: "Jumanji 3 Open World Trailer • Reaction" },
-      { id: "6kRZ55k0Eg8", date: "2026-10-27", views: "302K", title: "The Ramayan Marketing Scam Is Crazy" },
-      { id: "dvjY-2heJV0", date: "2026-10-24", views: "150K", title: "I Saw Clayface Movie" }
+      { id: "as_8PkL0E5g", date: "2026-11-13", views: "726K", title: "Dhindora 2 Trailer • Reaction" },
+      { id: "vhjDhD9LoBc", date: "2026-11-12", views: "357K", title: "Salman Bhai, Why?" },
+      { id: "vnC29zYBetQ", date: "2026-11-11", views: "215K", title: "Doom Did It Again" }
     ]
   },
 
