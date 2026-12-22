@@ -10,7 +10,7 @@
   ================================================================
 */
 const PJ = {
-  updated: "2026-12-15",
+  updated: "2026-12-22",
   name: "PJ Explained",
   realName: "Priyanshu Jaiswal",
   tagline: "Just a man with his internet connection.",
@@ -27,12 +27,12 @@ const PJ = {
 
   youtube: {
     name: "PJ Explained", handle: "@PJExplained", url: "https://www.youtube.com/@PJExplained",
-    subs: "2.71M", views: "2B+", videos: "3,382", since: "2017"
+    subs: "2.73M", views: "2B+", videos: "3,405", since: "2017"
   },
 
   instagram: {
     name: "thePJ", handle: "@pjexplained", url: "https://www.instagram.com/pjexplained",
-    followers: "962K", posts: "2,254", rhythm: "Daily",
+    followers: "982K", posts: "2,278", rhythm: "Daily",
     avgViews: "",     // e.g. "450K" — fill in from Instagram Insights, shows up automatically
     engagement: "",   // e.g. "6.2%"
     avatar: "/assets/ig-avatar.jpg" // saved locally; Instagram image links expire
@@ -40,36 +40,36 @@ const PJ = {
 
   // Latest Instagram reels (newest first). date = day it was posted.
   reels: [
-    { url: "https://www.instagram.com/pjexplained/reel/Dg-KSmqtobV/", date: "2026-12-15", img: "/assets/reels/Dg-KSmqtobV.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/Dg-FQGoyY_v/", date: "2026-12-15", img: "/assets/reels/Dg-FQGoyY_v.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/Dg-Bav3yBj6/", date: "2026-12-15", img: "/assets/reels/Dg-Bav3yBj6.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/Dg9R_DsBfXE/", date: "2026-12-15", img: "/assets/reels/Dg9R_DsBfXE.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/Dg7lTj7hae-/", date: "2026-12-14", img: "/assets/reels/Dg7lTj7hae-.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/Dg7fDrotmb3/", date: "2026-12-14", img: "/assets/reels/Dg7fDrotmb3.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/Dg6tQyMhqzn/", date: "2026-12-14", img: "/assets/reels/Dg6tQyMhqzn.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/Dg5NHUJBrDn/", date: "2026-12-13", img: "/assets/reels/Dg5NHUJBrDn.jpg" },
-    { url: "https://www.instagram.com/pjexplained/reel/Dg4_Vd0BR3n/", date: "2026-12-13", img: "/assets/reels/Dg4_Vd0BR3n.jpg" }
+    { url: "https://www.instagram.com/pjexplained/reel/DhQQbVQgXnf/", date: "2026-12-22", img: "/assets/reels/DhQQbVQgXnf.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DhP8veJhqaI/", date: "2026-12-22", img: "/assets/reels/DhP8veJhqaI.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DhPsa6tgK9a/", date: "2026-12-22", img: "/assets/reels/DhPsa6tgK9a.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DhPMwSkB_zL/", date: "2026-12-22", img: "/assets/reels/DhPMwSkB_zL.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DhN0MhPAbAd/", date: "2026-12-21", img: "/assets/reels/DhN0MhPAbAd.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DhMu0KLBFUa/", date: "2026-12-21", img: "/assets/reels/DhMu0KLBFUa.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DhK7UeLglkB/", date: "2026-12-20", img: "/assets/reels/DhK7UeLglkB.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DhKmRV9S6vE/", date: "2026-12-20", img: "/assets/reels/DhKmRV9S6vE.jpg" },
+    { url: "https://www.instagram.com/pjexplained/reel/DhKKBGbBokx/", date: "2026-12-20", img: "/assets/reels/DhKKBGbBokx.jpg" }
   ],
 
   // Your reach. Shown right under the hero.
   totals: [
-    { value: "2.71M",  label: "YouTube subscribers" },
-    { value: "962K",   label: "Instagram followers" },
+    { value: "2.73M",  label: "YouTube subscribers" },
+    { value: "982K",   label: "Instagram followers" },
     { value: "5.4M+",  label: "followers across platforms" },
     { value: "2.6B+",  label: "YouTube views" }
   ],
 
   // Every YouTube channel in the PJ Explained network. featured = big photo card on the home page.
   channels: [
-    { name: "PJ Explained",              handle: "@PJExplained",            subs: "2.71M", videos: "3.4K", url: "https://www.youtube.com/@PJExplained",            featured: true, tag: "Main channel", group: "pj", icon: "youtube", cover: "G-GOouv3dDI", coverPos: "50% 35%",
+    { name: "PJ Explained",              handle: "@PJExplained",            subs: "2.73M", videos: "3.4K", url: "https://www.youtube.com/@PJExplained",            featured: true, tag: "Main channel", group: "pj", icon: "youtube", cover: "G-GOouv3dDI", coverPos: "50% 35%",
       avatar: "https://yt3.googleusercontent.com/ytc/AIdro_kZDPy1Lt5dc0Doto1Dqb-uG24R6B1ZkeH7E58r4NMUxkE=s160-c-k-c0x00ffffff-no-rj" },
-    { name: "thePJ",                     handle: "@thepjoffical",           subs: "460K",  videos: "879",  url: "https://www.youtube.com/@thepjoffical",           featured: true, tag: "Reactions", group: "pj", icon: "youtube", cover: "pR3jJlXSMm0", coverPos: "62% 40%",
+    { name: "thePJ",                     handle: "@thepjoffical",           subs: "465K",  videos: "920",  url: "https://www.youtube.com/@thepjoffical",           featured: true, tag: "Reactions", group: "pj", icon: "youtube", cover: "pR3jJlXSMm0", coverPos: "62% 40%",
       avatar: "https://yt3.googleusercontent.com/ARz1iH-SuC2pPQffFIDkkA9B-VU6PIFTffNZg3UhNf9Ys5eDMv65fFxIHfMpX4Q5WlVWYX2fFg=s160-c-k-c0x00ffffff-no-rj" },
-    { name: "Men of Culture",            handle: "@menofculturepodcast",    subs: "421K",  videos: "640",  url: "https://www.youtube.com/@menofculturepodcast",    featured: true, tag: "Podcast", group: "moc", icon: "podcast", cover: "VrAqu5_tq2s", coverPos: "30% 40%", verified: true,
+    { name: "Men of Culture",            handle: "@menofculturepodcast",    subs: "422K",  videos: "642",  url: "https://www.youtube.com/@menofculturepodcast",    featured: true, tag: "Podcast", group: "moc", icon: "podcast", cover: "VrAqu5_tq2s", coverPos: "30% 40%", verified: true,
       avatar: "https://yt3.googleusercontent.com/yhWP66MIak2Jigz8WRrdzJj1UJA7df6WrkIdey5BbNk8O-D2G9pQTbIfK03erOlypgKsn5sH=s160-c-k-c0x00ffffff-no-rj" },
     { name: "Men of Culture Highlights", handle: "@menofculturehighlights", subs: "223K",  videos: "2.9K", url: "https://www.youtube.com/@menofculturehighlights", tag: "Podcast highlights", group: "moc", ext: true, icon: "podcast",
       avatar: "https://yt3.googleusercontent.com/ZTzKSl5khHFLDTAWkFP7PZZikio9a90V6XqQEOP8dO6eGiZhdU3m0bAeJrg1LYAMKCTQ5CzuFg=s160-c-k-c0x00ffffff-no-rj" },
-    { name: "Men of Culture Ultra",      handle: "@MenofCultureUltra",      subs: "166K",  videos: "278",  url: "https://www.youtube.com/@MenofCultureUltra", tag: "Podcast extension", group: "moc", ext: true, icon: "podcast",
+    { name: "Men of Culture Ultra",      handle: "@MenofCultureUltra",      subs: "167K",  videos: "278",  url: "https://www.youtube.com/@MenofCultureUltra", tag: "Podcast extension", group: "moc", ext: true, icon: "podcast",
       avatar: "https://yt3.googleusercontent.com/1rOrRYgogQ5e4VKojTNG7zU4-V3SxhSJFr-s-WOHpa8vBESdLjyzY0kUFMSrXExHGkq4_3jH=s160-c-k-c0x00ffffff-no-rj" },
     { name: "thePJ Gaming",              handle: "@gamingthepj",            subs: "70.8K", videos: "10",    url: "https://www.youtube.com/@gamingthepj", tag: "Gaming", group: "pj", icon: "gaming",
       avatar: "/assets/thepj-gaming.jpg" },
@@ -85,16 +85,16 @@ const PJ = {
   networkTotals: [
     { value: "4M+",    label: "YouTube subscribers" },
     { value: "2.6B+",  label: "YouTube views" },
-    { value: "8,000+", label: "videos published" },
+    { value: "8,100+", label: "videos published" },
     { value: "7",      label: "YouTube channels" }
   ],
 
   // Socials, shown with their real logos and colours. count = shown when filled in.
   // logo = the brand's icon name, bg = its brand colour
   socials: [
-    { name: "Instagram", handle: "@pjexplained", role: "Reels, posts and stories",         logo: "instagram", bg: "linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5)", count: "962K",   unit: "followers", url: "https://www.instagram.com/pjexplained" },
-    { name: "Facebook",  handle: "PJ Explained", role: "Videos and updates",         logo: "facebook",  bg: "#0866ff", count: "198K",   unit: "followers", url: "https://www.facebook.com/pjexplained" },
-    { name: "Threads",   handle: "@pjexplained", role: "Quick takes and updates",         logo: "threads",   bg: "#000",    count: "127.8K", unit: "followers", url: "https://www.threads.net/@pjexplained" },
+    { name: "Instagram", handle: "@pjexplained", role: "Reels, posts and stories",         logo: "instagram", bg: "linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5)", count: "982K",   unit: "followers", url: "https://www.instagram.com/pjexplained" },
+    { name: "Facebook",  handle: "PJ Explained", role: "Videos and updates",         logo: "facebook",  bg: "#0866ff", count: "201K",   unit: "followers", url: "https://www.facebook.com/pjexplained" },
+    { name: "Threads",   handle: "@pjexplained", role: "Quick takes and updates",         logo: "threads",   bg: "#000",    count: "127.6K", unit: "followers", url: "https://www.threads.net/@pjexplained" },
     { name: "X",         handle: "@pjexplained", role: "Posts and film chatter",         logo: "x",         bg: "#000",    count: "61.8K",  unit: "followers", url: "https://x.com/pjexplained" },
     { name: "Snapchat",  handle: "@pjexplained", role: "Stories and behind the scenes",         logo: "snapchat",  bg: "#fffc00", fg: "#000", url: "https://www.snapchat.com/add/pjexplained" },
     { name: "WhatsApp",  handle: "PJ Explained channel", role: "Channel for new video alerts", logo: "whatsapp",  bg: "#25d366", url: "https://whatsapp.com/channel/0029VaijEmHFXUuRpevXex2o" },
@@ -119,10 +119,10 @@ const PJ = {
     stats: [
       // key "appstore" is refreshed automatically; the others you update by hand
       { key: "downloads", value: "100K+", label: "downloads on Google Play" },
-      { key: "play",      value: "4.8★",  label: "Google Play · 8.66K reviews" },
-      { key: "appstore",  value: "4.7★",  label: "App Store · 394 ratings" },
+      { key: "play",      value: "4.8★",  label: "Google Play · 8.78K reviews" },
+      { key: "appstore",  value: "4.7★",  label: "App Store · 401 ratings" },
       { key: "rank",      value: "#181",  label: "App Store India · Entertainment" },
-      { key: "ig",        value: "47.5K",   label: "on Instagram @moctale.in" }
+      { key: "ig",        value: "47.9K",   label: "on Instagram @moctale.in" }
     ],
     // App screenshots from the store listing
     screens: [
@@ -142,27 +142,27 @@ const PJ = {
 
   // Latest YouTube uploads. id = the part after "watch?v=". date = day it went live.
   latest: [
-    { id: "5YC5u89g6Q0", channel: "PJ Explained",   date: "2026-12-15", views: "543K", title: "King Movie Trailer Review" },
-    { id: "hVrK54eWWeM", channel: "thePJ",          date: "2026-12-15", views: "1.1M", title: "KING Trailer • Reaction" },
-    { id: "nZwTumP3B34", channel: "PJ Explained",   date: "2026-12-13", views: "639K", title: "Don't Watch Avengers Doomsday Before This" },
-    { id: "4K2MECP9Zic", channel: "Men of Culture", date: "2026-12-12", views: "518K", title: "We Revisit Marvel from Endgame to Doomsday, Love & War" },
-    { id: "D215G4mZYBo", channel: "PJ Explained",   date: "2026-12-10", views: "1.2M", title: "Love & War Trailer Review" },
-    { id: "DKFalZYoe1Y", channel: "thePJ",          date: "2026-12-10", views: "829K", title: "Love & War Trailer • Reactions" },
-    { id: "Dc6qHf96vB4", channel: "PJ Explained",   date: "2026-12-08", views: "1M", title: "Doomsday Ne King Ko Tod Diya?" },
-    { id: "B4m7Fw7sQJQ", channel: "thePJ",          date: "2026-12-08", views: "580K", title: "Godzilla x Kong Supernova Teaser Trailer • Reaction" },
-    { id: "2JgJ_txOMag", channel: "Men of Culture", date: "2026-12-05", views: "665K", title: "Bhai, It's Done Bro" }
+    { id: "h21rehKhbcI", channel: "PJ Explained",   date: "2026-12-22", views: "551K", title: "How THOR Will Come Back" },
+    { id: "oo_BNUpbfCE", channel: "Men of Culture", date: "2026-12-22", views: "368K", title: "Our Doomsday Experience! King Trailer" },
+    { id: "6xRbpGWvSzc", channel: "PJ Explained",   date: "2026-12-21", views: "887K", title: "What Went Wrong In Avengers Doomsday?" },
+    { id: "v6v7ykRPnGY", channel: "PJ Explained",   date: "2026-12-20", views: "2.4M", title: "Avengers Secret Wars Explained" },
+    { id: "S300pLry718", channel: "PJ Explained",   date: "2026-12-19", views: "1.5M", title: "How Tony Stark Is Alive In Doomsday" },
+    { id: "BkX9PJuZVgU", channel: "PJ Explained",   date: "2026-12-17", views: "1.7M", title: "Avengers Doomsday Post-Credit Scenes & Ending Explained" },
+    { id: "smtyC6y5LkA", channel: "PJ Explained",   date: "2026-12-17", views: "547K", title: "Dune Part 3 Movie Review (Spoiler Free)" },
+    { id: "xytt3aosGGI", channel: "PJ Explained",   date: "2026-12-16", views: "3M", title: "Avengers Doomsday Movie Review (Spoiler Free)" },
+    { id: "hVrK54eWWeM", channel: "thePJ",          date: "2026-12-15", views: "1.6M", title: "KING Trailer • Reaction" }
   ],
 
   // Slider on /links: latest PJ Explained uploads
   pjVideos: [
-    { id: "5YC5u89g6Q0", date: "2026-12-15", views: "543K", title: "King Movie Trailer Review" },
-    { id: "nZwTumP3B34", date: "2026-12-13", views: "639K", title: "Don't Watch Avengers Doomsday Before This" },
-    { id: "D215G4mZYBo", date: "2026-12-10", views: "1.2M", title: "Love & War Trailer Review" },
-    { id: "Dc6qHf96vB4", date: "2026-12-08", views: "1M", title: "Doomsday Ne King Ko Tod Diya?" },
-    { id: "5hB_4awqV0Y", date: "2026-12-04", views: "1.1M", title: "Maatrubhumi Movie Review" },
-    { id: "CevjOY5bmdM", date: "2026-12-02", views: "1.3M", title: "Doctor Doom Collects Doctor Strange: Brand New Day Post-Credit Scene" },
-    { id: "T6LpX2ErJMs", date: "2026-11-30", views: "1M", title: "Who Will Beat Doctor Doom?" },
-    { id: "tkp4AElf-qs", date: "2026-11-28", views: "1.4M", title: "Bigg Boss Is NOT a Family Show" }
+    { id: "h21rehKhbcI", date: "2026-12-22", views: "551K", title: "How THOR Will Come Back" },
+    { id: "6xRbpGWvSzc", date: "2026-12-21", views: "887K", title: "What Went Wrong In Avengers Doomsday?" },
+    { id: "v6v7ykRPnGY", date: "2026-12-20", views: "2.4M", title: "Avengers Secret Wars Explained" },
+    { id: "S300pLry718", date: "2026-12-19", views: "1.5M", title: "How Tony Stark Is Alive In Doomsday" },
+    { id: "BkX9PJuZVgU", date: "2026-12-17", views: "1.7M", title: "Avengers Doomsday Post-Credit Scenes & Ending Explained" },
+    { id: "smtyC6y5LkA", date: "2026-12-17", views: "547K", title: "Dune Part 3 Movie Review (Spoiler Free)" },
+    { id: "xytt3aosGGI", date: "2026-12-16", views: "3M", title: "Avengers Doomsday Movie Review (Spoiler Free)" },
+    { id: "5YC5u89g6Q0", date: "2026-12-15", views: "1M", title: "KING Trailer Review" }
   ],
 
   // thePJ — the raw, real side of PJ Explained
@@ -170,19 +170,19 @@ const PJ = {
     name: "thePJ", handle: "@thepjoffical", url: "https://www.youtube.com/@thepjoffical",
     blurb: "The raw, unfiltered side of PJ Explained — first reactions the moment a trailer drops, no script, no edits.",
     stats: [
-      { value: "460K",  label: "subscribers" },
-      { value: "187M+", label: "views" },
-      { value: "1.5M",  label: "top reaction this month" }
+      { value: "465K",  label: "subscribers" },
+      { value: "188M+", label: "views" },
+      { value: "1.6M",  label: "top reaction this month" }
     ],
     videos: [
-      { id: "hVrK54eWWeM", date: "2026-12-15", views: "1.1M", title: "KING Trailer • Reaction" },
-      { id: "DKFalZYoe1Y", date: "2026-12-10", views: "829K", title: "Love & War Trailer • Reactions" },
-      { id: "B4m7Fw7sQJQ", date: "2026-12-08", views: "580K", title: "Godzilla x Kong Supernova Teaser Trailer • Reaction" },
-      { id: "SjSt-vXB3ho", date: "2026-12-07", views: "359K", title: "Spider-Man Beyond the Spider-Verse Trailer • Reactions" },
-      { id: "IhHUrke45lA", date: "2026-12-01", views: "417K", title: "Voltron Teaser Trailer • Reaction" },
-      { id: "eeKvrp1jqzc", date: "2026-12-01", views: "117K", title: "Star Wars Starfighter Teaser Trailer • Reaction" },
+      { id: "hVrK54eWWeM", date: "2026-12-15", views: "1.6M", title: "KING Trailer • Reaction" },
+      { id: "DKFalZYoe1Y", date: "2026-12-10", views: "853K", title: "Love & War Trailer • Reactions" },
+      { id: "B4m7Fw7sQJQ", date: "2026-12-08", views: "592K", title: "Godzilla x Kong Supernova Teaser Trailer • Reaction" },
+      { id: "SjSt-vXB3ho", date: "2026-12-07", views: "365K", title: "Spider-Man Beyond the Spider-Verse Trailer • Reactions" },
+      { id: "IhHUrke45lA", date: "2026-12-01", views: "419K", title: "Voltron Teaser Trailer • Reaction" },
+      { id: "eeKvrp1jqzc", date: "2026-12-01", views: "118K", title: "Star Wars Starfighter Teaser Trailer • Reaction" },
       { id: "ZofzcwNE7-c", date: "2026-11-23", views: "1.5M", title: "Avengers Doomsday Final Trailer • Reaction" },
-      { id: "as_8PkL0E5g", date: "2026-11-13", views: "728K", title: "Dhindora 2 Trailer • Reaction" }
+      { id: "as_8PkL0E5g", date: "2026-11-13", views: "729K", title: "Dhindora 2 Trailer • Reaction" }
     ]
   },
 
